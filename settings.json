@@ -1,0 +1,22 @@
+{
+  "name": "TickFreezeBot",
+  "bot-account": {
+    "username": "YourBotName",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "BIueTea.aternos.me",
+    "port": 48814,
+    "version": "1.21.2"
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": "changeme"
+    },
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 2000,
+    "max-reconnect-delay": 15000
+  }
+}
