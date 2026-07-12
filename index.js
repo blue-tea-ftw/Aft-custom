@@ -211,7 +211,7 @@ process.on('unhandledRejection', (reason) => {
 
 process.on('SIGTERM', () => {
   console.log('[System] SIGTERM received. Exiting.');
-  process.exit(0);
+  //process.exit(0);
 });
 
 process.on('SIGINT', () => {
